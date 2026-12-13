@@ -133,7 +133,7 @@ Most desk ops answer `{ ok: true, desk }`. Some add to it or differ: `paint` add
 
 - Paints, joins, cleans, renders, builds, redos and videos run on Comfy Cloud or the runner. The write answers at once; the result lands on the desk later. Poll `GET desk` every 10 to 20 s, and stop when the new picture, render or build state shows, or a failure field (above) names why. Check the one field you wait for: other entries on the desk may already be ready or failed.
 - Story pitches, blind reads and diagnoses take `async: true`; their results land in `desk.pitches`, `desk.blindReads`, `desk.diagnoses`.
-- Limits: one music render per lane at a time; at most 6 paints and joins on their way at once; one frames run per build and 2 in all. The runner is one GPU machine and its work queues: send a `tool` op to a build only once its `state` is `ready` or `failed`, and start one lane's renders and builds before the next. A refusal says what is busy: wait for it, then go on.
+- Limits: one music render per lane at a time; at most 6 paints and joins on their way at once; one frames run per build and 2 in all. Runner actions chain: start a render, build, join, redo, settings change or video only once nothing of the token is on the runner (no build `making`, no join running, no lane `rendering`). The Workshop's own agent is held to this; over HTTP nothing refuses it, so hold yourself to it. A refusal says what is busy: wait for it, then go on.
 - A token being revealed or already published refuses every write to its picked builds.
 
 ## Not reachable from outside

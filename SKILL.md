@@ -50,7 +50,7 @@ These are production and on-chain. Breaking one cannot be undone.
 - A token being revealed or published refuses writes to its picked builds. A walk into a published day is frozen. Do not fight these refusals; read their words.
 - Kinds the on-chain page does not play yet (the editor marks them "Plays on the site"): walk along, chase, his taxi placed by a scene, a cut that walks or looks left, a made character, a puppet's carry. Leave them out of a day that will be revealed unless the artist asks.
 - Spend is real: each paint, render, build and video costs GPU time. Paint 1 to 3 at a time, look, then decide. Never repaint with the same prompt (the model paints a near copy). Story pitches, polishing, compiling, blind reads and diagnoses share a monthly model budget, and opening a mood with no direction in the browser's Workshop starts a pitch by itself.
-- One music render per lane at a time, at most 6 paints and joins on their way, one frames run per build. The runner is one GPU machine: change a build only once it is `ready` or `failed`, and start lanes' renders and builds one after another. A refusal says what is busy: wait for it.
+- One music render per lane at a time, at most 6 paints and joins on their way, one frames run per build. Runner actions chain, as the Workshop's own agent does it: start a render, build, join, redo, settings change or video only once nothing of the token is on the runner (no build `making`, no join running, no lane `rendering`). A refusal says what is busy: wait for it.
 - Before 16:00 UTC, finish what the price may need. A new day published makes older renders stale: render again for builds after that.
 
 ## Words
